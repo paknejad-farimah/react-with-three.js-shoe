@@ -1,0 +1,25 @@
+.leva-c-kWgxhW { 
+    background:rgba(241, 226, 13, 0.8);
+    color: rgb(14, 10, 10) ;
+    font-size:24px;
+    font-weight: 'bold';
+transform: "scaleX(-1)" ;  
+}
+.btn-price {
+    position: absolute;
+  right: 20px; 
+  top: 30%; 
+  transform: translateY(-50%); 
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  }
+  
+  .btn-price:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+ 
